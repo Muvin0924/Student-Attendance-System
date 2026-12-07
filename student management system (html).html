@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Attendance Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Attendance Management System</h1>
+
+        <div class="form">
+            <input type="text" id="studentName" placeholder="Enter Student Name">
+            <input type="text" id="registerNo" placeholder="Enter Register Number">
+
+            <button onclick="addStudent()">Add Student</button>
+        </div>
+
+        <h2>Attendance Record</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>S.No</th>
+                    <th>Student Name</th>
+                    <th>Register No</th>
+                    <th>Present</th>
+                    <th>Absent</th>
+                    <th>Total</th>
+                    <th>Attendance %</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentTable">
+            </tbody>
+        </table>
+
+        <button class="report-btn" onclick="generateReport()">
+            Generate Report
+        </button>
+
+        <div id="report"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
